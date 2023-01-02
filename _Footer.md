@@ -1,1 +1,0 @@
-![](blob:https://hy0417-my.sharepoint.com/aca4087f-5d01-4f22-a980-815b9be6c87f.png)
