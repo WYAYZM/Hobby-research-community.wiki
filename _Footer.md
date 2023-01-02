@@ -1,1 +1,1 @@
-![](https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOmk6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVpRcE1HZWRpbTFQbFpBenRRLU9IZEFCVV9WSnZDeFNHRHkyODM2aG5MTmhPUT9lPThkS205aw.png)
+![](blob:https://hy0417-my.sharepoint.com/aca4087f-5d01-4f22-a980-815b9be6c87f.png)
