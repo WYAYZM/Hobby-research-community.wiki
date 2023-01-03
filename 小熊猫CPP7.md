@@ -30,3 +30,21 @@ https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU
 下载链接：
 
 https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVpPaFVCanFkUWxFcDdoWHZCcGZuU01CcF96OTZNaU56Y2VfbVNtQlh0LWF2QT9lPXg5WnhlbQ..exe
+
+小熊猫.C  .2.4.win32.无编译器.Setup
+
+下载链接：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVZDamZIY2tVLTVNdGRjSUVNb1lvWDRCTjNZeXVwNHg0azNTWWRLaG41OHlEZz9lPUpIOFFJbQ..exe
+
+小熊猫.C  .2.4.win64.MinGW-w64 X86_64 GCC 11.2.Setup
+
+下载链接：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVlSVndjME1tRXhFalRndVpDcUZEcHdCZ0FyMk1FbGFscG9xZDVheTlkWGdIZz9lPUY3RmtaOQ..exe
+
+小熊猫.C  .2.4.win64.无编译器.Setup
+
+下载链接：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWVDNUhHM0RqdFZHaUZlS1Z1eXNLNElCZlN1WXhGZVpuTG1yOTFUYzZ1WEtEZz9lPWtQa2h5Sg..exe
