@@ -4,7 +4,7 @@
 
 ## VMware Workstation 10 注册机 ：
 
-https://hy0417-my.sharepoint.com/:u:/r/personal/wyaznm_hy0417_onmicrosoft_com/Documents/%E6%9E%81%E5%AE%A2%E8%A3%85%E6%9C%BA%E7%9A%84%E8%97%8F%E5%AE%9D%E9%98%81/%E6%88%91%E7%9A%84%E5%B7%A5%E5%85%B7%E5%8C%85V2.0/%E5%B7%A5%E5%85%B7%E5%8C%85%E8%B5%84%E6%BA%90/VMware%20Workstation%20%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.Pro.Player.10.kg-embrace-mod.rar?csf=1&web=1&e=xXhVCZ
+https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.10.Keymaker.rar
 
 ## VMware Workstation 15 注册机 ：
 
