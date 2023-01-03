@@ -20,7 +20,7 @@ CRC32: FFFFFFFF
  
 4.安装时输入工行版序列号：MRX3F-47B9T-2487J-KWKMF-RPWBY 【此版本序列号已通过正版认证】 
  
-5.XP自动打补丁：## https://www.123pan.com/s/ZJ8RVv-uxNAv 
+## 5.XP自动打补丁：https://www.123pan.com/s/ZJ8RVv-uxNAv 
  
 6.安装好进入桌面，解压XP自动打补丁，打齐补丁 
  
@@ -28,7 +28,7 @@ CRC32: FFFFFFFF
  
 8.采用ES4封装，（封装软件前往yrxitong.com, IT天空专栏获取），集成序列号，XP封装专用离线驱动总裁驱动 
  
-封装系统下载链接：https://www.123pan.com/s/ZJ8RVv-UxNAv 
+## 封装系统下载链接：https://www.123pan.com/s/ZJ8RVv-UxNAv 
  
 文件校验： 
  
