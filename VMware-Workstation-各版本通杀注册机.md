@@ -1,0 +1,10 @@
+# VMware Workstation 各版本通杀注册机
+
+## VMware Workstation 15 注册机 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVowUkc0X2pzUnRKalJ5QlBtN1Q1YUVCTGlDRWpmLWlWTm82YzVtTjlfc3NxUT9lPWNGalFIaw.RAR
+
+
+## VMware Workstation 16 注册机 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVlrMHFUMzJzbkZCcU5nempGdE1nU1lCSFdGWjc2LXFqdU50LV9ETkJCQ3F0Zz9lPTZZa0g2OA.RAR
