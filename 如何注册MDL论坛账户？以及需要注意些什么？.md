@@ -2,8 +2,10 @@
 
 ## 首先打开MDL论坛主页链接：https://forums.mydigitallife.net/
 
-### 注册步骤：
-     
+## 注册步骤：
+
+### 方法一     
+
     1.打开Google Chrome浏览器复制粘贴MDL论坛主页的链接，当然也可以直接百度
 
     2.科学
@@ -12,7 +14,24 @@
 
     4.一定要选择一个能正常接收到邮件的邮箱，首选外国的Gmail，其次是国内的QQ邮箱
 
+### 方法二
+
+    1.直接点击 sign in 【机翻：登入——跟登录是一个意思】
+
+    2.然后点击：不，立即创建一个账户 【机翻】
+
+    3.这也是一种注册账户的方法，这里注册成功率高点
+
 别问我为什么不能用其他浏览器注册，问就是有意思不到的问题出现，比如用 Microsoft Edge 边缘浏览器 sign up 的话会被谷歌验证判定为机器人
+
+![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/%E5%A6%82%E4%BD%95%E6%B3%A8%E5%86%8CMDL%E8%AE%BA%E5%9D%9B%E8%B4%A6%E6%88%B7%EF%BC%9F%E4%BB%A5%E5%8F%8A%E9%9C%80%E8%A6%81%E6%B3%A8%E6%84%8F%E4%BA%9B%E4%BB%80%E4%B9%88%EF%BC%9F%E5%BC%95%E7%94%A8%E5%9B%BE%E7%89%87/QQ%E5%9B%BE%E7%89%8720230103221753.jpg?raw=true)
+
+## 感谢以下贡献者:
+
+MDL会员爱好研究
+
+MDL会员浅暮丶夜
+
 
 # 2.需要注意的
 
