@@ -8,3 +8,8 @@ https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU
 ## VMware Workstation 16 注册机 ：
 
 https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVlrMHFUMzJzbkZCcU5nempGdE1nU1lCSFdGWjc2LXFqdU50LV9ETkJCQ3F0Zz9lPTZZa0g2OA.RAR
+
+
+## VMware Workstation 17 注册机 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVd4LWZFNkQ0ZWhGdUNodE9xR1FnazBCazEyWU9YWFctbGFGaGNQSGRZZG9Udz9lPUJxMUJXWQ.RAR
