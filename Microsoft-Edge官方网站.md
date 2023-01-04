@@ -1,3 +1,7 @@
-# 微软官方普通版Edge下载
+# 微软官方普通版Microsoft Edge下载
 
-## https://www.microsoft.com/zh-cn/edge/home?form=MA13FJ
+### https://www.microsoft.com/zh-cn/edge/home?form=MA13FJ
+
+# 微软官方商业版Microsoft Edge下载
+
+### https://www.microsoft.com/zh-cn/edge/business/download?form=MA13FJ
