@@ -69,3 +69,30 @@ https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A
 ## VMware Workstation 11 各个小版本下载
 
 ### VMware-workstation-full-11.0.0-2305329 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWJHUFFZUm8tZ0JDdkJJQ00waVlUZU1CYkZLbGJlcTB4dElMU0JKNV9YRzZ0QT9lPXJPZkJ5Qg..exe
+
+### VMware-workstation-full-11.1.0-2496824 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWVob2szcC1WdnBBazRLcnRXcVV6YzhCS2NrSkY2ZENxUG4xQ3liVE5LYklFZz9lPU5CbjVHeA..exe
+
+### VMware-workstation-full-11.1.1-2771112 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVFIYXhHYnpESzFKa29ET29ydDdEUG9CZm1ZYXpDcm0zT0l2TElHOWNKc21Odz9lPXlvZWZybA..exe
+
+### VMware-workstation-full-11.1.2-2780323 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWJGeVdzdVB3RFZDaXo2TkNLLXhLT29CenhrUWp4S3JCSEFvN1JJRXZWWmZ6dz9lPXJrb0U4ZA..exe
+
+### VMware-workstation-full-11.1.3-3206955 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWU3ajhac3dwaEZIblpBTTU4OWJ2NUVCMWYyU3Npbi1IN0lkTld4bXY2YlpNZz9lPWRhVFFlQg..exe
+
+### VMware-workstation-full-11.1.4-3848939 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVZkMmMxLXUtTmhLbXRzZTNEWjV3R01CaXFlWUtGMHp5OEZvcDYtTWJEbE1yUT9lPUpmVDRTQg..exe
+
+### VMware Workstation 11 keygen ：
+
+https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.11.Keymaker.zip
+
