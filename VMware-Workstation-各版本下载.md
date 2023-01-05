@@ -227,3 +227,21 @@ https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU
 
 ### VMware-workstation-full-15.0.4-12990004 :
 
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVRpUnBCMm52bEJLajEwUnpDVG81ck1CU0R4Q25LRFJueUFZUkNIQ0FwTGQ1dz9lPXVzOFU1NA..exe
+
+### VMware-workstation-full-15.1.0-13591040 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVZ6QlF4LXhRTmRPZ0NxbVNEME5GMGtCcGVqdHJYMGNzc3NNSmRZblRSWk5Hdz9lPXFuRVFnNw..exe
+
+### VMware-workstation-full-15.5.0-14665864 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVJMbVcwakFLV1pEa01jNEV1TW5qN2tCdHB5TS1QNXpCQnBBX3VXeEFTdlVSUT9lPXo4NUlubA..exe
+
+### VMware-workstation-full-15.5.1-15018445 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVd6WUg4RlBncDlOa1R5aG1IcVpKYm9CWHFySjZqT3M2UFBKM2xFYzhUWlRCUT9lPWlnVW1RRQ..exe
+
+### VMware-workstation-full-15.5.2-15785246 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVZ1dVdtNUlIcFZLc1lNVlFObHJtUm9CQ0VZNXRkWVAzRUhDMHhGcm55Q0ZmQT9lPUplUlhHMA..exe
+
