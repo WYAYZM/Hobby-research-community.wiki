@@ -245,3 +245,76 @@ https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU
 
 https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVZ1dVdtNUlIcFZLc1lNVlFObHJtUm9CQ0VZNXRkWVAzRUhDMHhGcm55Q0ZmQT9lPUplUlhHMA..exe
 
+### VMware-workstation-full-15.5.5-16285975 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVFuaFdqMGdBSkZLaWhSNXcxYjcxT1FCVmkzMlFGSzdSYVpUekVpSWUyUUlOUT9lPUFNWnU1UA..exe
+
+### VMware-workstation-full-15.5.6-16341506 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVJyQkNhemdxdDlJdVczSkJLc19TRzRCeGN0bWVzd1JqanJEWC04Y0FyU2V3UT9lPThQamNjTA..exe
+
+### VMware-workstation-full-15.5.7-17171714 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVgxcmtGdWU5U3hDbUlfTzFuZXFZX29CX09wbHZSRTBfQ1gtNWJpQnZtRXhUQT9lPTZhcUlnZg..exe
+
+### VMware Workstation 15 keygen ：
+
+https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.15.Keymaker.rar
+
+
+## VMware Workstation 16 各个小版本下载
+
+### VMware-workstation-full-16.0.0-16894299 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVM0QXYxYkF5c2RFczhYYTV1LUZXQWtCbTNTUkthQ2RRUEZnTDd2eW9nZTBOZz9lPTV6NWZqNw..exe
+
+### VMware-workstation-full-16.1.0-17198959 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVhhOGdSaFVWYXRCZzZyS1dVb1ZhOUFCdnd4RXNycVltU1JDeW9odlVoNl9Idz9lPXNLWFQ1UQ..exe
+
+### vmware-workstation-full-16.1.1-17801498 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVRsV1JIaTNjVkpDb3Iydl9iRzJtRGNCT2tuWnVUQ1pKNnZYWVcyUHVVbUZBQT9lPUdLVEZ0ZA..exe
+
+### VMware-workstation-full-16.1.2-17966106 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVJtMFFuLUcwVzFGcXBLUC1RNHJLbjBCZlNLcXItc01kdGZUNkE5QWpoa2ZBQT9lPWxVVU5oMg..exe
+
+### VMware-workstation-full-16.2.0-18760230 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVEyOE5wNGVGTEpGdmRxZjBxbkVkeFFCSkRLZXhEaGxCWkx2ZndZcEgyMVRudz9lPTFwNk5OUA..exe
+
+### VMware-workstation-full-16.2.1-18811642 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVZWNkRuX0hNQWxQa0gtMWZKQ0lvRlVCVzdXTmxob0ZUNkhhNllMUUpMTzBDZz9lPVNRNnNnbQ..exe
+
+### VMware-workstation-full-16.2.2-19200509 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVNIbjgtY0JFWHhJbTdndmdHYmpxVE1CUzEtOE9jM0lxV1lNLTRsUHZTd2JyQT9lPUlXdHQ0eA..exe
+
+### VMware-workstation-full-16.2.3-19376536 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVVMbUpsUmtOX3ROamZsUC1jWjVKY01CNTF0dE9mbmtJd2lPckFXOTRocC03dz9lPU5ETlY2WA..exe
+
+### VMware-workstation-full-16.2.4-20089737 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVhlanlSMDAtRlZPdkVILWVaS0xMWjBCdHBkSFNVUnZrNjc2UFo0MEY1T0JLQT9lPWZtZlNKbQ..exe
+
+### VMware-workstation-full-16.2.5-20904516 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWJaY2tHOEtFU1JNa2Q1bzBveTRRejBCaGU3OThMeU9Ud0llRWpaMkQ3WjBZZz9lPVVUWlRtWQ..exe
+
+### VMware Workstation 16 keygen ：
+
+https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.16.Keymaker.rar
+
+
+## ## VMware Workstation 17 各个小版本下载
+
+### VMware-workstation-full-17.0.0-20800274 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVlEUnVLNDNxTjlJbVdiSlNUaGhRdndCNkNfMkFFMGd6MXBULUQ0SldjY2xDUT9lPUs0ckhPbA..exe
+
+### VMware Workstation 16 keygen ：
+
+https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.Pro.Player.17.kg-embrace-mod.rar
