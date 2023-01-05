@@ -22,6 +22,31 @@ https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU
 
 https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVhnbXl2aW41RlpHcW9mNW1xUW9LLVlCZ1hlM1JKUDhBbjFVOGZXdTJCUGJvdz9lPXk0ZnZqNQ..exe
 
+### VMware Workstation 9 keygen ：
+
+https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.9.Keymaker.zip
+
 
 ## VMware Workstation 10 各个小版本下载
+
+### VMware-workstation-full-10.0.0-1295980 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVhXTlZTVlRwVnREbV9Hb09zTGZPYVFCWk9kODJCcGxJREd1RjF1UHByVnEzUT9lPXRBbjNkbg..exe
+
+### VMware-workstation-full-10.0.1-1379776 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVdxMUxrRWV6SVpJa2h5cnR4ZTNFUVVCT1pyaWJkYVhOcHZxYUpLVUJ1N3lfdz9lPWVueFltcw..exe
+
+### VMware-workstation-full-10.0.2-1744117 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWZfb0I2dzNaYTVJcHdMRERSeXVtYzRCbHBnTHhYeXNXUnlsekpWVVlFMF9BUT9lPU5KSndmcA..exe
+
+### VMware-workstation-full-10.0.3-1895310 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVp3LTdWR25abzVKbG8telZqR0ZuUU1CZERJNjM4X2NNWDZpN29ySHZvVUl2Zz9lPWtjOFFObw..exe
+
+### VMware-workstation-full-10.0.4-2249910 ：
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVJZS0VWYmM4REpGbzRId3VndVB3WWtCazhqU3lPVE9NVzEyS3RJb2NQbm43QT9lPUhjdm5SeA..exe
+
 
