@@ -315,6 +315,6 @@ https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A
 
 https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVlEUnVLNDNxTjlJbVdiSlNUaGhRdndCNkNfMkFFMGd6MXBULUQ0SldjY2xDUT9lPUs0ckhPbA..exe
 
-### VMware Workstation 16 keygen ：
+### VMware Workstation 17 keygen ：
 
 https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.Pro.Player.17.kg-embrace-mod.rar
