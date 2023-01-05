@@ -205,3 +205,25 @@ https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU
 ### VMware Workstation 14 keygen ：
 
 https://jsd.cdn.zzko.cn/gh/WYAYZM/Hobby-research-community@master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E7%A0%B4%E8%A7%A3%E8%BD%AF%E4%BB%B6/VMware%20%E6%B3%A8%E5%86%8C%E6%9C%BA/VMware.Workstation.14.Keymaker.rar
+
+
+## VMware Workstation 15 各个小版本下载
+
+### VMware-workstation-full-15.0.0-10134415 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVU4b0ZxZjQybnBEc2NackJQTVNZM0VCRmRTa2toTWZVVUc2T1pxU2xrYkg2UT9lPW56ZEhDRQ..exe
+
+### VMware-workstation-full-15.0.1-10737736 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRVFVRnVPWncwWXhOdEQwdWhCb3gtbkFCX3VFMHF6X3FUZnNVNXoycFBkWFY2dz9lPXJUVGN6Sg..exe
+
+### VMware-workstation-full-15.0.2-10952284 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWVWTG5fU05GS2xCb2xuTW1VSGRxMzhCeXp4aXE0bnUwYVlQN2g0UUZmRl9qQT9lPUVkOGc2Qw..exe
+
+### VMware-workstation-full-15.0.3-12422535 :
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWJWOEJPalUxQVpJbmZTLXFFandWdThCcXRwZ0V0NFpCWVB5OVNoc3NYejlhQT9lPUREaGpWcA..exe
+
+### VMware-workstation-full-15.0.4-12990004 :
+
