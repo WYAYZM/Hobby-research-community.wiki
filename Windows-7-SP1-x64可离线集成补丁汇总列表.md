@@ -1,6 +1,6 @@
-# Windows 7 SP1 x64对应版本可离线集成补丁汇总列表
+# Windows 7 SP1 x64可离线集成补丁汇总列表
 
-## Windows 7 SP1 x64 Home Basic
+## Windows 7 SP1 x64 
 
 ### Windows6.1-KB982018-v3-x64.cab
 
