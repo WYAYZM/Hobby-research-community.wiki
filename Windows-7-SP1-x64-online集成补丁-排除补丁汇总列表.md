@@ -1,6 +1,6 @@
-# Windows 7 SP1 x64 对应版本online集成补丁+排除补丁汇总列表
+# Windows 7 SP1 x64 online集成补丁+排除补丁汇总列表
 
-## Windows 7 SP1 x64 Home Basic
+## Windows 7 SP1 x64 
 
 ### Windows6.1-KB2533552-x64.cab
 
