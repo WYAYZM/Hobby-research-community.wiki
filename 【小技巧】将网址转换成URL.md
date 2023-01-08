@@ -21,4 +21,4 @@
 
 ### 打开批处理，输入想要变成快捷方式的网址，示例：www.baidu.com
 
-批处理下载：blob:https://github.com/ef23fbf4-97b6-4511-a9d3-b7324fe67232
+批处理下载：https://github.com/WYAYZM/Hobby-research-community/tree/master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E5%BA%B7%E5%B0%91%E5%87%BA%E5%93%81%E6%89%B9%E5%A4%84%E7%90%86
