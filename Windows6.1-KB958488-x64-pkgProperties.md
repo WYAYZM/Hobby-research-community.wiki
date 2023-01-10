@@ -23,3 +23,35 @@
 产品名称="Windows 6.1"
 
 支持链接="http://support.microsoft.com?kbid=958488"
+
+感谢MDL会员:爱好研究
+
+提供翻译
+
+原文
+
+Applies to="Windows 6.1"
+
+Build Date="2010/1/28"
+
+Company="Microsoft Corporation"
+
+File Version="1"
+
+Installation Type="FULL"
+
+Installer Engine="WUSA.EXE"
+
+Installer Version="N/A"
+
+KB Article Number="958488"
+
+Language="ALL"
+
+Package Type="Update"
+
+Processor Architecture="amd64"
+
+Product Name="Windows 6.1"
+
+Support Link="http://support.microsoft.com?kbid=958488"
