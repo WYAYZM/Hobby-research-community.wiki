@@ -1,4 +1,4 @@
-Windows 7 SP1 February vs. May
+# Windows 7 SP1 February vs. May
 
 ## What is the difference between the official version of Windows 7 SP1 in February and the upgraded version in May?
 
