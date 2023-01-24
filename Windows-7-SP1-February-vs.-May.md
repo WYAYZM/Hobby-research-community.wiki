@@ -1,8 +1,10 @@
-# Windows 7 SP1 February vs. May
+# Windows 7 SP1 February vs May
 
 ## What is the difference between the official version of Windows 7 SP1 in February and the upgraded version in May?
 
-Answer: The only difference between the official version of Windows 7 SP1 in February and the upgraded version of Wu Yufen is that there is one missing replacement patch. The patch that came with the May version was replaced in February 2014, and the extra ones were replaced by later updates. Yes, February is SP1 without U, the one with U is just an official fix Username does not support creating in digital form
+Answer: The only difference between the official version of Windows 7 SP1 in February and the upgraded version in May is that there is one missing replacement patch. Replaced, in February it was SP1 without U, the one with U is just an official repair username does not support digital creation, the one with U in May mainly has KB2534111, but this patch is not used in the follow-up KB3125574 Replaced by individual patches, and KB3125574 itself contains replacements for both patches
+
+To sum up: The best foundation for Windows 7 SP1 is the version without U in the image name, and the version with U belongs to the official redundant data image
 
 ***
 
