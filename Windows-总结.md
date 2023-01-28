@@ -1,10 +1,20 @@
-关机方法
+# Windows 总结
+
+***
+
+## 关机方法
+
 1：开始按钮，关机
+
 2：AIT+f4，关机
+
 3：Ctrl+Alt+delete(右下角会有个关机按钮
+
 4：win+r，输入cmd，shutdown/s,或打开power shell，输入cmd，然后在输入shutdown/s
+
 5：新建快捷方式，然后在键入对象位置的框中输入，slidetoshutdown
 
+***
 Edge建议
 由于老版本edge已经停止支持，我推荐升级到最新的edge，也包括win7和win8.1
 新版edge增加了很多功能，可以自定义他的外观，还新增了 Microsoft reward（估计就是个游戏应用）而win10的1511到2004始终用的是老版本edge，当然我用的是1903
