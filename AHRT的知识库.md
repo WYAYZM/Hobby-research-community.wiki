@@ -29,5 +29,14 @@
 ![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/AHRT%E7%9A%84%E7%9F%A5%E8%AF%86%E5%BA%93%E5%BC%95%E7%94%A8%E5%9B%BE%E7%89%87/360%E7%9A%84%E5%8E%86%E5%8F%B2%E4%B8%8E%E5%8F%91%E5%B1%95.png?raw=true)
 
 </h3>
+
+***
+
+<h4>
+
+    这里来谈谈我个人对360旗下绝大多数产品的评价:
+
+    360安全卫士对此我是深恶痛绝的,各种各样的流氓行径,不经用户同意,私自搜集用户个人的信息
+</h4>
     
 
