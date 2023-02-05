@@ -24,11 +24,17 @@
 
 ![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/%E7%B3%BB%E7%BB%9F%E5%8F%91%E5%B8%83%E9%A2%84%E8%A7%88%E4%B8%93%E7%94%A8/Windows%207%20SP1%2064bit%20%E5%9C%B0%E5%9F%BA%E7%89%88%E7%BB%88%E7%BB%93%E9%95%9C%E5%83%8F/7601.26321/2023.2.5/%E5%AE%B6%E5%BA%AD%E6%99%AE%E9%80%9A%E7%89%88%E9%A2%84%E8%A7%88.png?raw=true)
 
+<p>家庭普通版实装补丁列表:</p>
+
+https://github.com/WYAYZM/Hobby-research-community/blob/master/%E7%88%B1%E5%A5%BD%E7%A0%94%E7%A9%B6%E7%A4%BE%E5%8C%BA/%E5%9C%B0%E5%9F%BA%E6%AF%8D%E7%9B%98%E7%A8%8B%E5%BA%8F%E5%88%97%E8%A1%A8/Windows%207%20SP1%2064-bit%20Foundation%20Five-in-One%20Edition/HomeBasic/HomeBasic.txt
+
 ***
 
 <p>第三张图是家庭高级版:</p>
 
 ![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/%E7%B3%BB%E7%BB%9F%E5%8F%91%E5%B8%83%E9%A2%84%E8%A7%88%E4%B8%93%E7%94%A8/Windows%207%20SP1%2064bit%20%E5%9C%B0%E5%9F%BA%E7%89%88%E7%BB%88%E7%BB%93%E9%95%9C%E5%83%8F/7601.26321/2023.2.5/%E5%AE%B6%E5%BA%AD%E9%AB%98%E7%BA%A7%E7%89%88%E9%A2%84%E8%A7%88.png?raw=true)
+
+<p>家庭普通版实装补丁列表: <br>  <br> </p>
 
 ***
 
@@ -36,17 +42,23 @@
 
 ![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/%E7%B3%BB%E7%BB%9F%E5%8F%91%E5%B8%83%E9%A2%84%E8%A7%88%E4%B8%93%E7%94%A8/Windows%207%20SP1%2064bit%20%E5%9C%B0%E5%9F%BA%E7%89%88%E7%BB%88%E7%BB%93%E9%95%9C%E5%83%8F/7601.26321/2023.2.5/%E4%B8%93%E4%B8%9A%E7%89%88%E9%A2%84%E8%A7%88.png?raw=true)
 
+<p>家庭普通版实装补丁列表: <br>  <br> </p>
+
 ***
 
 <p>第五张图是旗舰版:</p>
 
 ![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/%E7%B3%BB%E7%BB%9F%E5%8F%91%E5%B8%83%E9%A2%84%E8%A7%88%E4%B8%93%E7%94%A8/Windows%207%20SP1%2064bit%20%E5%9C%B0%E5%9F%BA%E7%89%88%E7%BB%88%E7%BB%93%E9%95%9C%E5%83%8F/7601.26321/2023.2.5/%E6%97%97%E8%88%B0%E7%89%88%E9%95%9C%E5%83%8F%E9%A2%84%E8%A7%88.png?raw=true)
 
+<p>家庭普通版实装补丁列表: <br>  <br> </p>
+
 ***
 
 <p>第六张图是企业版:</p>
 
 ![](https://github.com/WYAYZM/Hobby-research-community/blob/master/picture/%E7%B3%BB%E7%BB%9F%E5%8F%91%E5%B8%83%E9%A2%84%E8%A7%88%E4%B8%93%E7%94%A8/Windows%207%20SP1%2064bit%20%E5%9C%B0%E5%9F%BA%E7%89%88%E7%BB%88%E7%BB%93%E9%95%9C%E5%83%8F/7601.26321/2023.2.5/%E4%BC%81%E4%B8%9A%E7%89%88%E9%95%9C%E5%83%8F%E9%A2%84%E8%A7%88.png?raw=true)
+
+<p>家庭普通版实装补丁列表: <br>  <br> </p>
 
 ***
 
