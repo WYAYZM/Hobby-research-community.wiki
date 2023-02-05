@@ -62,7 +62,9 @@ https://github.com/WYAYZM/Hobby-research-community/blob/master/%E7%88%B1%E5%A5%B
 
 ***
 
-<p>下载直链: <br> <br> https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWR1dG90UWp4WWxCazhGbnZ0S2dhZ0lCVW1XUWJHN191RjBIdDJPZTd5dkM2QT9lPVptbWEydA.ISO</p>
+<p>下载直链:</p>
+
+https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9oeTA0MTctbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvd3lhem5tX2h5MDQxN19vbm1pY3Jvc29mdF9jb20vRWR1dG90UWp4WWxCazhGbnZ0S2dhZ0lCVW1XUWJHN191RjBIdDJPZTd5dkM2QT9lPVptbWEydA.ISO
 
 <p>这里还是多说两句,为了避免有人不知道什么是直链,这里解释一下,直链的意思是:直链是文件在网盘中的HTTP地址,可以直接外部下载,不用进入资源分享页面</p>
 
